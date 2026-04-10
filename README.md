@@ -181,7 +181,7 @@ rmarkdown::render("inflation_simulation.Rmd")
 ## Author
 
 **Sara El Fellah**  
-Economics Major | Applied Statistics Minor  
+Economics Major
 *Interested in quantitative economics, macrofinance, and data analysis*
 
 ---
